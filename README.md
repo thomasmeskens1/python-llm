@@ -40,7 +40,7 @@ Ao construir este projeto, dominei conceitos essenciais de engenharia de softwar
      ```bash
      touch .env
      ```
-   * Abra o arquivo e insira as suas credenciais seguindo este modelo:
+   * Abra o arquivo e insira as suas credenciais este é somente um exemplo caso opte por usar uma API externa e não localmente como fiz no meu projeto:
      ```env
      GROQ_API_KEY=sua_chave_da_groq_aqui
      GCP_API_KEY=sua_chave_do_google_aqui
