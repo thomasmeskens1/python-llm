@@ -5,7 +5,7 @@ Este projeto faz parte dos meus estudos na carreira de **Engenharia de Agentes d
 ## 🚀 O que este projeto faz?
 O objetivo principal deste repositório é demonstrar como o Python pode atuar como uma ponte para consumir modelos de linguagem de grande porte (LLMs). Durante o desenvolvimento, o script foi desenhado para processar e classificar dados textuais (como listas de resenhas) utilizando provedores de nuvem.
 
-## 🧠 Aprendizados da Etapa 2 (Base)
+## 🧠 Aprendizados
 Ao construir este projeto, dominei conceitos essenciais de engenharia de software voltada para IA:
 * **Ambientes Isolados:** Configuração e ativação de ambientes virtuais (`.venv`) no Linux para gestão de dependências.
 * **Consumo de APIs de LLMs:** Integração prática utilizando os SDKs da OpenAI e da Groq.
